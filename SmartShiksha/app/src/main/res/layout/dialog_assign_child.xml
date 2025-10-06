@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter your child's admission number to link your accounts."
+        android:textColor="@color/shiksha_text_secondary"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/editTextAdmissionNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_chat_input"
+        android:hint="Admission Number"
+        android:inputType="textCapCharacters"
+        android:padding="16dp"
+        android:textColor="@color/shiksha_text_primary"
+        android:textColorHint="@color/shiksha_text_secondary" />
+
+</LinearLayout>

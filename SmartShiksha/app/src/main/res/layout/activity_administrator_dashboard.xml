@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/shiksha_background"
+    tools:context=".AdministratorDashboardActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header Section -->
+            <TextView
+                android:id="@+id/textViewAdminName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Welcome, Admin"
+                android:textColor="@color/shiksha_primary_blue"
+                android:textSize="26sp" />
+
+            <!-- Dashboard Grid -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:useDefaultMargins="false"
+                android:alignmentMode="alignMargins">
+
+                <!-- Card: Manage Fees -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardViewManageFees"
+                    style="@style/DashboardCard">
+                    <LinearLayout android:layout_height="wrap_content" android:layout_width="match_parent" android:orientation="vertical" android:padding="16dp" android:gravity="center">
+                        <ImageView android:layout_height="36dp" android:layout_width="36dp" android:src="@drawable/ic_menu_edit"/>
+                        <TextView android:layout_height="wrap_content" android:layout_width="wrap_content" android:text="Manage Fees" android:layout_marginTop="8dp" android:textColor="@color/shiksha_text_primary"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: View Fees -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardViewViewFees"
+                    style="@style/DashboardCard">
+                    <LinearLayout android:layout_height="wrap_content" android:layout_width="match_parent" android:orientation="vertical" android:padding="16dp" android:gravity="center">
+                        <ImageView android:layout_height="36dp" android:layout_width="36dp" android:src="@drawable/ic_menu_search"/>
+                        <TextView android:layout_height="wrap_content" android:layout_width="wrap_content" android:text="View Fees" android:layout_marginTop="8dp" android:textColor="@color/shiksha_text_primary"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card: View Payments -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardViewViewPayments"
+                    style="@style/DashboardCard">
+                    <LinearLayout android:layout_height="wrap_content" android:layout_width="match_parent" android:orientation="vertical" android:padding="16dp" android:gravity="center">
+                        <ImageView android:layout_height="36dp" android:layout_width="36dp" android:src="@drawable/ic_menu_recent_history"/>
+                        <TextView android:layout_height="wrap_content" android:layout_width="wrap_content" android:text="Payments" android:layout_marginTop="8dp" android:textColor="@color/shiksha_text_primary"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </GridLayout>
+
+            <!-- Spacer to push logout button to the bottom -->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/logoutButton"
+                style="@style/DestructiveButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="48dp"
+                android:text="Logout" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

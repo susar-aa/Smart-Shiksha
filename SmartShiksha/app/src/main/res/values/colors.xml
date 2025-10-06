@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shiksha_primary_blue">#07557b</color>
+    <color name="shiksha_success_green">#228e5c</color>
+    <color name="shiksha_accent_orange">#ff9136</color>
+
+    <color name="shiksha_background">#F2F2F7</color>
+    <color name="shiksha_card_background">#FFFFFF</color>
+    <color name="shiksha_text_primary">#1C1C1E</color>
+    <color name="shiksha_text_secondary">#8A8A8E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="red">#FF3B30</color>
+</resources>

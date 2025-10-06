@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/ic_check_circle"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/textViewReceiptTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/shiksha_text_primary"
+        android:textSize="18sp"
+        tools:text="Monthly Tuition Fee" />
+
+    <TextView
+        android:id="@+id/textViewReceiptAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/shiksha_primary_blue"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:text="Rs: 250.00" />
+
+    <TextView
+        android:id="@+id/textViewReceiptDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/shiksha_text_secondary"
+        android:textSize="14sp"
+        tools:text="Paid on: 2025-08-24" />
+
+</LinearLayout>
